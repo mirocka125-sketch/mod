@@ -1,0 +1,8 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+[[mods]]
+modId="blockshow"
+version="1.0"
+displayName="Block Show"
+description="Шоу Мистера Джекпота"
